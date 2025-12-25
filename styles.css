@@ -406,6 +406,16 @@ section {
     color: var(--text-primary);
 }
 
+.project-info h3 a {
+    color: var(--text-primary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.project-info h3 a:hover {
+    color: var(--primary-color);
+}
+
 .project-info p {
     color: var(--text-secondary);
     margin-bottom: 1rem;
